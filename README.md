@@ -28,11 +28,10 @@ streamlit run app.py
 
 ### Also available via Streamlit Cloud
 
-Go to [insert URL]
+Go to [littersimulation.streamlit.app](https://littersimulation.streamlit.app)
 
 ## 🎯 Interactive Controls
 - Adjust grid size, number of agents, and garbage bins
-- Control the "litter influence" parameter to see social effects
-- Run simulations with different time lengths
+- Run simulations with different time lengths to see how long it takes for emergent behaviour to occur (or if the tipping point is never reached)
 
 **Happy Simulating! 🌳**

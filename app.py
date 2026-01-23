@@ -700,7 +700,7 @@ st.markdown("---")
 st.markdown("""
 <div style='text-align: left; color: #5a6c4d; padding: 20px;'>
     <p><strong><center>Litter Accumulation in Public Spaces</center></strong></p>
-    <p style='font-size: 0.9em;'>Built upon initial code by <a href="https://www.linkedin.com/in/nathanreedau/">Nate Reed</a> & <a href="https://www.linkedin.com/in/ben-marshall-298346267/">Ben Marshall</a> in October 2024</p>
+    <p style='font-size: 0.9em;'>Built upon initial code by <a href="https://www.linkedin.com/in/nathanreedau/">Nate Reed</a> & <a href="https://www.linkedin.com/in/ben-marshall-298346267/">Ben Marshall</a> in October 2024. Read the full paper <a href="https://github.com/nathrek/rubbish_agents/blob/main/CITS4403_35.pdf">here</a></p>
     <p style='font-size: 0.85em;'>Based on the following papers:
     <ul style='font-size: 0.85em;'>
             <li>Tehan et. al. <a href="https://www.researchgate.net/publication/341071504_Beacons_of_litter_A_social_experiment_to_understand_how_the_presence_of_certain_littered_items_influences_rates_of_littering">Beacons of litter</a> (2017)</li>
