@@ -536,8 +536,8 @@ if st.session_state.simulation_run:
             st.info(f"**Bin Usage:** {bin_pct:.1f}% ended in bins")
         
         with col2:
-            # Find inflection point where ground exceeds bins over 5 step moving average
-            window = 10
+            # Find inflection point where ground exceeds bins over 15 step moving average
+            window = 15
             ground = np.array(st.session_state.ground_rubbish_accumulator)
             bins = np.array(st.session_state.bin_rubbish_accumulator)
             ground_ma = np.convolve(ground, np.ones(window)/window, mode='valid')
